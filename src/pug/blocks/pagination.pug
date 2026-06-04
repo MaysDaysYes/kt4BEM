@@ -1,0 +1,14 @@
+mixin pagination(current,total)
+
+nav.pagination
+
+    each val in [...Array(total).keys()]
+        var page = val + 1;
+
+    if page === current
+
+        button.pagination__item.pagination__item_current = page
+
+    else
+
+        отbutton.pagination__item = page

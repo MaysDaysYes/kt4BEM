@@ -1,0 +1,8 @@
+.product-card__button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #000000;
+  color: #ffffff;
+  cursor: pointer;
+}

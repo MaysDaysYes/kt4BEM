@@ -1,0 +1,21 @@
+main.catalog-layout
+
+aside.filter.catalog-layout__filter
+
+section.product-grid.catalog-layout__products.product-grid_columns_3
+
+include pagination.pug
+
+mixin catalogLayout(filterData, products)
+
+    main.catalog-layout
+
+        .catalog-layout__filter
+
+            +filter(filterData)
+
+        .catalog-layout__products
+
+            +productGrid(products)
+
+            +pagination(1,10)

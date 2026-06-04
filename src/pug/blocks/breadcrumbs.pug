@@ -1,0 +1,14 @@
+mixin breadcrumbs(items)
+nav.breadcrumbs
+
+    each item, index in items
+
+    if index !== items.length - 1
+
+        span.breadcrumbs__item= item
+
+        span.breadcrumbs__separator /
+
+    else
+
+        span.breadcrumbs__item.breadcrumbs_current= item

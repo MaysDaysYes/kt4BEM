@@ -1,0 +1,20 @@
+mixin filter(groups)
+
+    aside.filter
+
+        h2.filter__title Фильтр
+
+        each group in groups
+
+            .filter__group
+
+                each item in group.items
+
+                    label.filter__label
+
+                        input.filter__checkbox(
+                            type='checkbox'
+                            value=item
+                        )
+
+                        | #{item}

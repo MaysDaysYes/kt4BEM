@@ -1,0 +1,17 @@
+{
+  "name": "bem-project",
+  "version": "1.0.0",
+  "description": "BEM catalog project",
+  "scripts": {
+    "build": "gulp build",
+    "watch": "gulp watch"
+  },
+  "devDependencies": {
+    "glob": "^11.0.3",
+    "gulp": "^5.0.1",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-pug": "^5.0.0",
+    "gulp-uglify": "^3.0.2"
+  }
+}

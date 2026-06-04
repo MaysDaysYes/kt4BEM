@@ -1,0 +1,6 @@
+.catalog-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 30px;
+  padding: 20px 40px;
+}

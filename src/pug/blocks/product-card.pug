@@ -1,0 +1,20 @@
+mixin productCard(product)
+
+    -
+        var classes = 'product-card';
+
+        if(product.sale)
+            classes += ' product-card_sale';
+
+    article(class=classes)
+
+        .product-card__image
+
+        h3.product-card__title= product.title
+
+        span.product-card__price= product.price + ' ₽'
+
+        button.product-card__button(
+            data-title=product.title
+        )
+            В корзину

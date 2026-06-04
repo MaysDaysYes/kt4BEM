@@ -1,0 +1,81 @@
+include ../blocks/breadcrumbs.pug
+include ../blocks/catalog-layout.pug
+
+doctype html
+
+html(lang='ru')
+
+    head
+
+        meta(charset='UTF-8')
+
+        title Каталог смартфонов
+
+        link(
+            rel='stylesheet'
+            href='dist/bundle.css'
+        )
+
+    body.page
+
+        -
+            var breadcrumbsData = [
+                'Главная',
+                'Каталог',
+                'Смартфоны'
+            ];
+
+            var filterData = [
+                {
+                    items: [
+                        'Samsung',
+                        'Apple',
+                        'Xiaomi'
+                    ]
+                }
+            ];
+
+            var products = [
+                {
+                    title: 'iPhone 15',
+                    price: '89990',
+                    sale: true
+                },
+                {
+                    title: 'Samsung S24',
+                    price: '79990',
+                    sale: false
+                },
+                {
+                    title: 'Xiaomi 14',
+                    price: '59990',
+                    sale: false
+                },
+                {
+                    title: 'iPhone 14',
+                    price: '74990',
+                    sale: false
+                },
+                {
+                    title: 'Samsung A55',
+                    price: '39990',
+                    sale: true
+                },
+                {
+                    title: 'Redmi Note 14',
+                    price: '29990',
+                    sale: false
+                }
+            ];
+
+        +breadcrumbs(breadcrumbsData)
+
+        +catalogLayout(
+            filterData,
+            products
+        )
+
+        script(
+            src='dist/bundle.js'
+            defer
+        )

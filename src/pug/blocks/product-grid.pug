@@ -1,0 +1,11 @@
+include product-card.pug
+
+mixin productGrid(products)
+
+    section.product-grid.product-grid_columns_3
+
+    each product in products
+
+        .product-grid__item
+
+            +productCard(product)
